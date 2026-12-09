@@ -9,7 +9,7 @@ import java.util.Optional;
 import java.util.concurrent.atomic.AtomicLong;
 
 public class InMemoryExpenseRepository implements ExpenseRepository {
-    private Map<Long, Expense> storage = new HashMap<>();
+    private final Map<Long, Expense> storage = new HashMap<>();
     private final AtomicLong sequence = new AtomicLong(0);
 
     @Override

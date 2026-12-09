@@ -8,9 +8,9 @@ public class Expense {
     private final Long id;
 
     private BigDecimal amount;
-    private Category category;
-    private LocalDate date;
-    private String description;
+    private final Category category;
+    private final LocalDate date;
+    private final String description;
 
     public Expense(Long id, BigDecimal amount, Category category, LocalDate date, String description) {
         this.id = id;
@@ -26,9 +26,6 @@ public class Expense {
 
     public BigDecimal getAmount() {
         return amount;
-    }
-    public void setAmount(BigDecimal amount) {
-        this.amount = amount;
     }
 
     public Category getCategory() {

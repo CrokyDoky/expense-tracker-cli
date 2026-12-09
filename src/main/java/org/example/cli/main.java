@@ -1,4 +1,4 @@
-package org.example;
+package org.example.cli;
 
 import org.example.model.Category;
 import org.example.model.Expense;
@@ -10,13 +10,11 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 
 
-class Main {
+class main {
      public static void main(String[] args) {
          ExpenseRepository repository = new InMemoryExpenseRepository();
          ExpenseService service = new ExpenseService(repository);
-
-         Expense expense = service.save(new BigDecimal(120), Category.FOOD, LocalDate.now(), null);
-         System.out.println(expense);
+         new ConsoleApp(service).run();
 
      }
 }
